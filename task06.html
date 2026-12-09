@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+<title>Завдання 6</title>
+<link rel="stylesheet"
+ href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { font-family: Arial, sans-serif; }
+  .page { height: 100vh; height: 100dvh; }
+  .box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 0;
+    border: 1px solid #b5b5b5;
+    color: #fff;
+    font-size: clamp(32px, 7vw, 96px);
+  }
+  .one { background: #4f81bd; }
+  .two { background: #ffc000; }
+  .three { background: #c00000; }
+  .row { height: 100%; }
+  .box { height: calc(100% / 3); }
+  @media (min-width: 1200px) {
+    .box { height: 50%; color: #fff; }
+    .one { background: #4f81bd; }
+    .two { background: #ffc000; }
+    .three { background: #c00000; }
+  }
+</style>
+</head>
+<body>
+<main class="page container-fluid p-0">
+  <div class="row no-gutters">
+    <div class="box one col-12">#1</div>
+    <div class="box two col-12 col-xl-6">#2</div>
+    <div class="box three col-12 col-xl-6">#3</div>
+  </div>
+</main>
+</body>
+</html>

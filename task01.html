@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+<title>Завдання 1</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { font-family: Arial, sans-serif; }
+  .page { height: 100vh; height: 100dvh; }
+  .box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 0;
+    border: 1px solid #b5b5b5;
+    color: #fff;
+    font-size: clamp(32px, 7vw, 96px);
+  }
+  .one { background: #4f81bd; }
+  .two { background: #ffc000; }
+  .three { background: #c00000; }
+  .page { display: flex; flex-wrap: wrap; }
+  .box { flex: 0 0 100%; height: calc(100% / 3); }
+  @media (min-width: 1200px) {
+    .box { height: 50%; color: #fff; }
+    .one { flex-basis: 100%; background: #4f81bd; }
+    .two { flex-basis: 50%; background: #ffc000; }
+    .three { flex-basis: 50%; background: #c00000; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="box one">#1</div>
+  <div class="box two">#2</div>
+  <div class="box three">#3</div>
+</main>
+</body>
+</html>
